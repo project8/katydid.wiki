@@ -8,12 +8,13 @@
 
 ## Contents
 This manual is organized by library, with one page describing the purpose of and how to use each library.
+
 * [[Katydid Installation|Getting and Installing Katydid]]
 * [[Egg Library|The Egg Library]]
 * [[FFT Library|The FFT Library]]
 
 ## Getting Help
-* Email Noah: nsoblath-at-mit.edu
+* Send your question by email to Noah Oblath: nsoblath-at-mit.edu
 * For installation problems: [[Katydid Installation]]
 * For ROOT problems: [ROOT Website](http://root.cern.ch/drupal/)
 
