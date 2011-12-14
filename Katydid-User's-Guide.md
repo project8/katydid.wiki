@@ -2,14 +2,20 @@
 
 ## Latest Release: (pre-release)
 
-## References
-* Getting and Installing Katydid
+## Resources
 * User's Manual -- this document
 * Reference Manual -- Doxygen class documentation included with the package
 
+## Contents
+This manual is organized by library, with one page describing the purpose of and how to use each library.
+* [[Katydid Installation|Getting and Installing Katydid]]
+* [[Egg Library|The Egg Library]]
+* [[FFT Library|The FFT Library]]
+
 ## Getting Help
 * Email Noah: nsoblath-at-mit.edu
-* [ROOT Website](http://root.cern.ch/drupal/)
+* For installation problems: [[Katydid Installation]]
+* For ROOT problems: [ROOT Website](http://root.cern.ch/drupal/)
 
 ## Requirements
 * Tested on: Mac OS X and Linux
