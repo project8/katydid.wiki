@@ -9,9 +9,9 @@
 ## Contents
 This manual is organized by library, with one page describing the purpose of and how to use each library.
 
-* [[Katydid Installation|Getting and Installing Katydid]]
-* [[Egg Library|The Egg Library]]
-* [[FFT Library|The FFT Library]]
+* [[Getting and Installing Katydid|Katydid Installation]]
+* [[The Egg Library]]
+* [[The FFT Library]]
 
 ## Getting Help
 * Send your question by email to Noah Oblath: nsoblath-at-mit.edu
