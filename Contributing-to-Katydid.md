@@ -1,5 +1,6 @@
 ## Git
 Katydid uses the Git version control system.  There are many resources available on the Web if you're new to Git or just need to brush up on the commands:
+
 * GitHub has a [Help](http://help.github.com/) page.
 * The [git community book](http://book.git-scm.com/) is a very thorough resource.
 * For a reminder about various commands, check out a [cheat sheet](http://help.github.com/git-cheat-sheets/).
