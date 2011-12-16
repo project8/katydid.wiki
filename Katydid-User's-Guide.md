@@ -1,6 +1,6 @@
 ### Katydid is a C++-based analysis package for the Project 8 experiment.
 
-## Latest Release: 0.5
+## Latest Release: 0.5.1
 
 ## Resources
 * User's Manual -- this document
