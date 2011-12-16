@@ -1,5 +1,8 @@
 ## Git
-Katydid uses the Git version control system.  The [git community book](http://book.git-scm.com/) is one of many resources available on the Web to help you use Git effectively.
+Katydid uses the Git version control system.  There are many resources available on the Web if you're new to Git or just need to brush up on the commands:
+* GitHub has a [Help](http://help.github.com/) page.
+* The [git community book](http://book.git-scm.com/) is a very thorough resource.
+* For a reminder about various commands, check out a [cheat sheet](http://help.github.com/git-cheat-sheets/).
 
 ## Branching model
 Git development follows a particular branching model that has proven effective elsewhere.  It's based on the model described on [nvie.com](http://nvie.com/posts/a-successful-git-branching-model/).  The master branch should always contain stable, ready-to-use code.  Periodically tagged releases will be made from the master branch.
