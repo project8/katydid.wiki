@@ -2,8 +2,8 @@
 ### Distribution Tarball
 These are produced automatically by github as https://github.com/project8/katydid/tarball/TAG_NAME.
 
-[v0.5](https://github.com/project8/katydid/tarball/v0.5)
-[v0.5.1](https://github.com/project8/katydid/tarball/v0.5.1)
+* [v0.5](https://github.com/project8/katydid/tarball/v0.5)
+* [v0.5.1](https://github.com/project8/katydid/tarball/v0.5.1)
 
 ### Github
 Katydid source can be found on the [Project 8 Github repository](https://github.com/project8/katydid).  You will need to have CMake installed on your computer (version 2.6 or better).  It's also useful to have ccmake or cmake-gui to make the configuration step easier.
