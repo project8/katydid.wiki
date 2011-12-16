@@ -6,7 +6,9 @@ Katydid uses the Git version control system.  There are many resources available
 * For a reminder about various commands, check out a [cheat sheet](http://help.github.com/git-cheat-sheets/).
 
 ## Branching model
-Git development follows a particular branching model that has proven effective elsewhere.  It's based on the model described on [nvie.com](http://nvie.com/posts/a-successful-git-branching-model/).  The master branch should always contain stable, ready-to-use code.  Periodically tagged releases will be made from the master branch.
+Git development follows a particular branching model that has proven effective elsewhere.  The model is described in detail, with helpful diagrams [here](http://nvie.com/posts/a-successful-git-branching-model/).  I'll summarize the main points:
+
+The master branch should always contain stable, ready-to-use code.  Periodically tagged releases will be made from the master branch.
 
 The primary location for code development is in the develop branch.  These are changes meant for the next release.  Both the master and develop branches will live on the remote repository.  All of the other branches can exist only on local repositories, or they can be pushed to GitHub.
 
