@@ -1,0 +1,13 @@
+## Git
+Katydid uses the Git version control system.  The [git community book](http://book.git-scm.com/) is one of many resources available on the Web to help you use Git effectively.
+
+## Branching model
+Git development follows a particular branching model that has proven effective elsewhere.  It's based on the model described on [nvie.com](http://nvie.com/posts/a-successful-git-branching-model/).  The master branch should always contain stable, ready-to-use code.  Periodically tagged releases will be made from the master branch.
+
+The primary location for code development is in the develop branch.  These are changes meant for the next release.  Both the master and develop branches will live on the remote repository.  All of the other branches can exist only on local repositories, or they can be pushed to GitHub.
+
+Development projects that are large, or will take a long time, can be done in temporary feature branches.  When the work in a feature branch is ready for use, it should be merged into the develop branch.
+
+In preparation for a release, once all of the features bound for the release are ready, a release branch will be created from the develop branch.  From that point until the release, only bugfixes are allowed in the release branch, and further changes to the develop branch will be aimed for the following release.  After testing is complete the release branch is merged into the master branch, and a tagged version is created.
+
+If bugs are discovered in the master branch, they are fixed in a hotfix branch (or directly in the master branch), and a new tag is created with a revision number.
