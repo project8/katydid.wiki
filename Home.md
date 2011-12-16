@@ -19,6 +19,7 @@ This manual is organized by library, with one page describing the purpose of and
 ## Getting Help
 * Send your question by email to Noah Oblath: nsoblath-at-mit.edu
 * For installation problems: [[Katydid Installation]]
+* Found a bug or have a suggestion: submit an [issue](https://github.com/project8/katydid/issues)
 * For ROOT problems: [ROOT Website](http://root.cern.ch/drupal/)
 
 ## Requirements
