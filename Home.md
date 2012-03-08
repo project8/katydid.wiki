@@ -24,6 +24,7 @@ This manual is organized by library, with one page describing the purpose of and
 
 ## Requirements
 * Tested on: Mac OS X and Linux
+* Compilers tested: gcc and LLVM
 * [ROOT](http://root.cern.ch/drupal/) 5.24 or higher, with the FFTW library installed
 * [CMake](http://www.cmake.org) 2.6 or higher (and optional ccmake or cmake-gui)
 * [Boost](http://www.boost.org) 1.36 or higher
