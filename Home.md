@@ -27,6 +27,10 @@
 ## Requirements
 * Tested on: Mac OS X and Linux
 * Compilers tested: gcc and LLVM
-* [ROOT](http://root.cern.ch/drupal/) 5.24 or higher, with the FFTW library installed
+* [ROOT](http://root.cern.ch/drupal/) 5.24 or higher, with the FFTW library installed (note: post v0.9, ROOT is no longer a requirement)
 * [CMake](http://www.cmake.org) 2.6 or higher (and optional ccmake or cmake-gui)
 * [Boost](http://www.boost.org) 1.36 or higher
+
+## Copyright and Licensing
+* The copyright for all original code in Katydid belongs to the Project 8 collaboration and the authors of the code.
+* Katydid is licensed under the [GNU General Public License v3.0](http://www.gnu.org/licenses/gpl-3.0.txt)
