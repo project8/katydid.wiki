@@ -12,6 +12,7 @@
 This manual is organized by library, with one page describing the purpose of and how to use each library.
 
 * [[Getting and Installing Katydid|Katydid Installation]]
+* [[Contributing to Katydid]]
 * [[User's Guide]]
 * [[Developer's Guide]]
 * [[Libraries]]
