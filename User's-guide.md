@@ -23,7 +23,7 @@ Here is an annotated example of a JSON-based configuration file:
         {                                // The value for "test-configurable" is a nested block of parameters
             "int-data": 5,               // An integer value
             "double-data": 50,           // A floating-point value. "50", "50.0", "50.135481", etc are ok; "50." would produce an error.
-            "string-data": "It works!"   // A string value (in quotes!)
+            "string-data": "It works!",  // A string value (in quotes!)
             "bool-data": true            // A boolean value
         },                               // The closing bracket ends the parameter block; if more parameters follow, there should be a comma after the bracket.
      
