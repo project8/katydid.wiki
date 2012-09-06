@@ -19,25 +19,25 @@ Here is an annotated example of a JSON-based configuration file:
                                          // Nesting is done with blocks in curly brackets.
     
     {                                    // Files should start with an opening bracket, and end with a closing bracket.
-        "test-configurable":             // name of the first block of parameters -- this name is specified in the executable.
-        {                                // the value for "test-configurable" is a nested block of parameters
-            "int-data": 5,               // an integer value
-            "double-data": 50,           // a floating-point value. "50", "50.0", "50.135481", etc are ok; "50." would produce an error.
-            "string-data": "It works!"   // a string value (in quotes!)
-            "bool-data": true            // a boolean value
-        },                               // the closing bracket ends the parameter block; if more parameters follow, there should be a comma after the bracket.
+        "test-configurable":             // Name of the first block of parameters -- this name is specified in the executable.
+        {                                // The value for "test-configurable" is a nested block of parameters
+            "int-data": 5,               // An integer value
+            "double-data": 50,           // A floating-point value. "50", "50.0", "50.135481", etc are ok; "50." would produce an error.
+            "string-data": "It works!"   // A string value (in quotes!)
+            "bool-data": true            // A boolean value
+        },                               // The closing bracket ends the parameter block; if more parameters follow, there should be a comma after the bracket.
      
         "nested-data":
         {
             "single-data":222,
         
-            "sub-data":                  // here is a parameter block nested inside another block.
+            "sub-data":                  // Here is a parameter block nested inside another block.
             {
                 "single-data":111,
                 "multi-data":345,        // Some parameters can be specified multiple times, depending on how the information is used.
                 "multi-data":567,
                 "multi-data":789
-            }                            // this closing bracket does not have a comma following it, because there are no parameters after it.
+            }                            // This closing bracket does not have a comma following it, because there are no parameters after it.
         }
     }
 
