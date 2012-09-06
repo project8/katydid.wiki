@@ -5,16 +5,17 @@
 ### Katydid is a C++-based analysis toolkit for the Project 8 experiment.
 
 ## Resources
-* User's Guide -- this document
+* Wiki -- this document
 * Reference Manual -- Doxygen class documentation included with the package
 
 ## Contents
 This manual is organized by library, with one page describing the purpose of and how to use each library.
 
 * [[Getting and Installing Katydid|Katydid Installation]]
-* [[Contributing to Katydid]]
-* [[The Egg Library]]
-* [[The FFT Library]]
+* [[User's Guide]]
+* [[Developer's Guide]]
+* [[Libraries]]
+* [[Executables]]
 
 ## Getting Help
 * Send your question by email to Noah Oblath: nsoblath-at-mit.edu
