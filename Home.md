@@ -15,7 +15,7 @@ This manual is organized by library, with one page describing the purpose of and
 * [[Contributing to Katydid]]
 * [[User's Guide]]
 * [[Developer's Guide]]
-* [[Libraries]]
+* [[Modules]]
 * [[Executables]]
 
 ## Getting Help
