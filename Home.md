@@ -9,12 +9,12 @@
 * Reference Manual -- Doxygen class documentation included with the package
 
 ## Contents
-This manual is organized by library, with one page describing the purpose of and how to use each library.
-
 * [[Getting and Installing Katydid|Katydid Installation]]
 * [[Contributing to Katydid]]
 * [[User's Guide]]
 * [[Developer's Guide]]
+* [[Configuration File Options]]
+* [[Command Line Options]]
 * [[Modules]]
 * [[Executables]]
 
