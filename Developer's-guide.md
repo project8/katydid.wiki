@@ -14,7 +14,7 @@ Processors can typically be split into three parts:
 
 For new Katydid developers, it is probably easiest to approach creating a new Processor in that order.  First simply develop a class that performs a specific action on a type of Data.  Next implement the Configure method so that your Processor can be automatically configured via Configuration system.  Finally, add the relevant signals and slots.
 
-## More about Data: 
+## More about Data
 A Data class is meant to be a set of data that all go together.  For example, there's a time series Data class called KTProgenitorTimeSeriesData that has the time series information plus all of the other associated information from the egg file.  For the most part, there's a close pairing between Data classes and Processor classes, because a Processor typically produces a particular type of Data.  KTCorrelator produces KTCorrelationData, and KTHoughTransform produces KTHoughData.  There are also cases where types of Data are produced by different Processors: KTWignerVille and KTSlidingWindowFFTW produce KTSlidingWindowFSDataFFTW.
 
 ## Configuration Mechanism
