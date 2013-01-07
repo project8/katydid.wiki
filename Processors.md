@@ -5,7 +5,9 @@
 # Signals and Slots
 
 # Configuration (instructions apply to all classes that should be configurable)
-All classes that are able to be configured via the configuration system should inherit from KTConfigurable.  KTConfigurables have a member function Configure(const KTPStoreNode*) that is used to perform the configuration of the KTConfigurable instance.  The KTPStoreNode pointer that is passed to the instance should be the branch of the configuration tree that is relevant to that instance.  It can then process that branch in any way it sees fit.
+All classes that are able to be configured via the configuration system should inherit from KTConfigurable. When making a configurable class, it will need to implement a `Bool_t Configure(const KTPStoreNode* node)` function, which will be responsible for correctly setting up the class to be used.  See the documentation for the class KTPStoreNode for information on how to access the configuration information.  As KTPStoreNode is a wrapper for Boost's [Property Tree](http://www.boost.org/doc/libs/1_52_0/doc/html/property_tree.html) library, their documentation may also be useful.  See the patterns for using a KTPStoreNode below for suggestions on how to configure your class.
+
+Any configurable class also needs a "config name."  KTConfigurable::fConfigName should be set to something unique (across Katydid) in the derived class's constructor. 
 
 ## Patterns for using a KTPStoreNode
 Here are some examples of code that has been used to configure different KTConfigurable classes in Katydid.  This is an incomplete list, and if new ways are developed, they should be added here.
