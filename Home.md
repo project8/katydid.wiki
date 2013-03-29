@@ -17,6 +17,7 @@
 * [[Command Line Options]]
 * [[Modules]]
 * [[Executables]]
+* [[Known Issues]]
 
 ## Getting Help
 * Send your question by email to Noah Oblath: nsoblath-at-mit.edu
