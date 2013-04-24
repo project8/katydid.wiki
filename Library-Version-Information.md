@@ -1,0 +1,47 @@
+Development and use of katydid happens on a variety of different systems. The list of versions known to work or not work will be kept here along with other potentially useful information.
+
+
+# Version Lists
+## Operating System
+### Known to Work
+* Linux (Gentoo) kernel 3.7.10 x86_64
+
+## Compilers
+### Known to work
+* gcc: 4.6.3
+
+## Google Protocol Buffers (protobuf)
+### Known to work
+* 2.4.0a
+
+## boost
+### Known to work
+* 1.49.0
+
+## fftw
+### Known to Work
+* 3.3.3-r2
+
+### Known to not work
+* anything < 3.3
+
+## log4cxx
+### Known to Work
+* 0.10.0
+
+## Eigen
+### Known to have issues
+* 3.0.6 (warns that sparse module API is not stable and katydid does not build, have not tested further)
+
+# System Lists
+## myrna
+the following are installed from portage
+* OS: Gentoo linux 3.7.10 x86_64
+* gcc: 4.6.3
+* protobuf: 2.4.0a
+* boost: 1.49.0
+* fftw: 3.3.3-r2
+* log4cxx: 0.10.0
+
+the rest are built from source
+* root: 5.34.06
