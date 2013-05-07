@@ -5,9 +5,14 @@ Dependencies between the modules are certainly allowed, though care should be ta
 The library filenames are libKatydid[ModuleName].so (or .dylib).
 
 The modules in Katydid are:
-* **Utility** -- General-use classes that are convenient and typically used throughout Katydid.
+* **Analysis** -- Classes that perform various higher-level analyses of time- and frequency-space data.
+* **Candidates** -- Classes that are responsible for identifying and analyzing candidates
 * **Core** -- Classes that comprise the various systems within Katydid (e.g. the system of data classes, or the configuration file system).
+* **Data** -- A collection of all of the data classes that are used by the various modules. They are all here to reduce interdependencies between the modules.
 * **Egg** -- Classes used to read egg files and create events with the basic time-series data.
+* **Evaluation** -- Classes used to do meta-analysis of candidates and how well analyses are performing compared to MC truth
 * **FFT** -- Classes for performing Fast Fourier Transforms.
-* **Analysis** -- Higher-level analysis classes that don't otherwise have a module to call home.
-* **Output** -- Classes used to output various types of data.  This module depends on all of the other Katydid modules, and no modules (currently) depend on it.
+* **Input** -- Classes used to read various types of data from files or other sources
+* **Output** -- Classes used to output various types of data.
+* **Simulation** -- Classes that can generate time series
+* **Utility** -- General-use classes that are convenient and typically used throughout Katydid.
