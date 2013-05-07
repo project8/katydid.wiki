@@ -11,7 +11,7 @@ Known bugs/features/things-to-watch-out-for should be listed here. Please try to
 
     Exact cause unknown, but it's something having to do with FFTW in KTComplexFFTW, when the destructor is called.
 
-    Only occurs in certain configurations, but what part of the configuration is necessary for the problem to occur is unknown.
+    Only occurs in certain configurations, but what part of the configuration is necessary for the problem to occur is unknown.  It may be that it only occurs when multiple instances of KTComplexFFTW are being used (whether this holds true for KTSimpleFFT also is unknown).
 
     Stack trace:
 ```
