@@ -38,5 +38,5 @@
 * log4cxx -- optional
 
 ## Copyright and Licensing
-* The copyright for all original code in Katydid belongs to the Project 8 collaboration and the authors of the code.
-* Katydid is licensed under the [GNU General Public License v3.0](http://www.gnu.org/licenses/gpl-3.0.txt)
+* The copyright for all original code in Katydid belongs to the the authors of Katydid and their institutions.
+* Katydid is an open-source distribution.  See the LICENSE file in the distribution for the full license text.
