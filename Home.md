@@ -19,7 +19,8 @@
 * For Developers
   * [[Contributing to Katydid]]
   * [[Modules]]
-  * [[Developer's Guide]]
+  * [[Creating a Processor]]
+  * [[Developer's Guide]] (outdated)
 * [[Configuration File Options]]
 * [[Command Line Options]]
 * [[Known Issues]]
