@@ -1,6 +1,6 @@
 # Katydid
 
-## [[katydid_logo_small.png|alt=Katydid logo|width=100px|align=middle]] v1.0.0
+## [[katydid_logo_small.png|alt=Katydid logo|width=100px|align=middle]] v1.6.0
 
 ### Katydid is a C++-based analysis toolkit for the Project 8 experiment.
 
@@ -14,7 +14,7 @@
   * [[The Big Idea]]
   * [[User Interface]]
   * [[Executables]]
-  * [[Available Processors]]
+  * [[Processors]]
   * [[Setting up a Config File]]
 * For Developers
   * [[Contributing to Katydid]]
