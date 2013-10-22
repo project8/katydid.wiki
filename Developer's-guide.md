@@ -30,5 +30,5 @@ The purpose of the Configuration mechanism is to allow objects to be setup at ru
 
 # How do I . . .
 
-* [[make a new Processor?|Processors]]
+* [[make a new Processor?|Creating a Processor]]
 * [[add a new Data class?|Data]]
