@@ -11,11 +11,14 @@
 ## Contents
 * [[Getting and Installing Katydid|Katydid Installation]]
 * For Users
+  * [[The Big Idea]]
   * [[User Interface]]
-  * [[Modules]]
   * [[Executables]]
+  * [[Available Processors]]
+  * [[Setting up a Config File]]
 * For Developers
   * [[Contributing to Katydid]]
+  * [[Modules]]
   * [[Developer's Guide]]
 * [[Configuration File Options]]
 * [[Command Line Options]]
