@@ -10,13 +10,15 @@
 
 ## Contents
 * [[Getting and Installing Katydid|Katydid Installation]]
-* [[Contributing to Katydid]]
-* [[User's Guide]]
-* [[Developer's Guide]]
+* For Users
+  * [[User Interface]]
+  * [[Modules]]
+  * [[Executables]]
+* For Developers
+  * [[Contributing to Katydid]]
+  * [[Developer's Guide]]
 * [[Configuration File Options]]
 * [[Command Line Options]]
-* [[Modules]]
-* [[Executables]]
 * [[Known Issues]]
 
 ## Getting Help
