@@ -32,7 +32,6 @@
 * For ROOT problems: [ROOT Website](http://root.cern.ch/drupal/)
 
 ## Requirements
-More complete listing of versions required/tested etc ate [[Library-Version-Information]]
 * Tested on: Mac OS X and Linux
 * Compilers tested: gcc and LLVM
 * [CMake](http://www.cmake.org) 2.6 or higher
@@ -43,6 +42,8 @@ More complete listing of versions required/tested etc ate [[Library-Version-Info
 * Eigen -- optional, though some functionality will not be available without it
 * ROOT -- optional, though some functionality will not be available without it
 * log4cxx -- optional
+
+More detailed information can be found on the [[Library-Version-Information]] page.
 
 ## Copyright and Licensing
 * The copyright for all original code in Katydid belongs to the the authors of Katydid and their institutions.
