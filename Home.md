@@ -32,6 +32,7 @@
 * For ROOT problems: [ROOT Website](http://root.cern.ch/drupal/)
 
 ## Requirements
+More complete listing of versions required/tested etc ate [[Library-Version-Information]]
 * Tested on: Mac OS X and Linux
 * Compilers tested: gcc and LLVM
 * [CMake](http://www.cmake.org) 2.6 or higher
