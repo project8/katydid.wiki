@@ -31,6 +31,7 @@
 ## IO Module
 * KTBasicAsciiWriter -- "basic-ascii-writer"
 * KTBasicROOTFileWriter -- "basic-root-writer"
+* KTDataDisplay -- "data-display"
 * KTJSONWriter -- "json-writer"
 * KTMultiFileJSONReader -- "multifile-json-reader"
 * KTMultiFileROOTTreeReader -- "mf-root-tree-reader"
