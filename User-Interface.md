@@ -2,45 +2,94 @@ For programs that use the "official" application interface (e.g. via the Katydid
 
 Before getting to the configuration files or command-line options, there are three important built-in command line options that all users should be aware of:
 * **-h [--help]** -- Print the help message for the executable and exit.
-* ** --help-config -- Print the help message after reading the configuration file; additional command-line options are shown which can be used to modify values read in from the file.
 * **-v [--version]** -- Print the version information for the executable and exit.
-* **-c [--config-file] /path/to/config/file.json** -- Specifies the path to the configuration file that should be used.
+* **-c [--config] /path/to/config/file.json** -- Specifies the path to the configuration file that should be used.
 
 ## Configuration Files
-Configuration files in Katydid are formatted using JSON.  All standard JSON notation, with the exception of arrays, are supported.  The parameters in a configuration file are organized into blocks with curly brackets.  Parameters appear as comma-separated name-value pairs, where the name is a string in quotes, and the value can be a quoted string, an integer or floating-point number (floating-point numbers should NOT end in a decimal), a boolean ("true" or "false" without quotes), or a nested block of parameters.
+Configuration files in Katydid are formatted using JSON.  All standard JSON notation is supported.  The parameters in a configuration file are organized into blocks with curly brackets.  Parameters appear as comma-separated name-value pairs, where the name is a string in quotes, and the value can be a quoted string, an integer or floating-point number (floating-point numbers should NOT end in a decimal), a boolean ("true" or "false" without quotes), an array of parameters, or a nested block of parameters.
 
-Here is an annotated example of a JSON-based configuration file:
+Configuration files are broken up into two main sections:
+* Configuring the processor toolbox, including defining which processors will be used, how they are connected, and which processor(s) is in charge of the run,
+* Configuring each individual processor.
 
-                                         // Comments can either follow the double-forward slash, on the same line.
-                                         /* Or they can be placed between slash-asterisk and asterisk-slash
-                                            on multiple lines */
-    
-                                         // Nesting is done with blocks in curly brackets.
-    
-    {                                    // Files should start with an opening bracket, and end with a closing bracket.
-        "test-configurable":             // Name of the first block of parameters -- this name is specified in the executable.
-        {                                // The value for "test-configurable" is a nested block of parameters
-            "int-data": 5,               // An integer value
-            "double-data": 50,           // A floating-point value. "50", "50.0", "50.135481", etc are ok; "50." would produce an error.
-            "string-data": "It works!",  // A string value (in quotes!)
-            "bool-data": true            // A boolean value
-        },                               // The closing bracket ends the parameter block; if more parameters follow, there should be a comma after the bracket.
-     
-        "nested-data":
-        {
-            "single-data":222,
+Here is an example of an annotated JSON-formatted configuration file:
+
+```
+{
+    "processor-toolbox":
+    {
+        "comment": "declare which processors will be used, and how they will be referenced in this file",
+        "processors":
+        [
+	        { "type": "egg-processor",       "name": "egg" },
+	        { "type": "simple-fft",          "name": "fft" },
+	        { "type": "basic-root-writer",   "name": "writer" },
+	        { "type": "throughput-profiler", "name": "profiler" }
+        ],
         
-            "sub-data":                  // Here is a parameter block nested inside another block.
-            {
-                "single-data":111,
-                "multi-data":345,        // Some parameters can be specified multiple times, depending on how the information is used.
-                "multi-data":567,
-                "multi-data":789
-            }                            // This closing bracket does not have a comma following it, because there are no parameters after it.
-        }
-    }
+        "comment": "set the connections between the processors",
+        "connections":
+        [
+	        {
+	            "signal": "egg:header",
+	            "slot": "fft:header",
+	            "order": 0
+	        },
+	        {
+	            "signal": "egg:header",
+	            "slot": "profiler:start",
+	            "order": 1
+	        },
+	        
+	        {
+	            "signal": "egg:ts",
+	            "slot": "profiler:data",
+	            "order": 0
+	        },
+	        {
+	            "signal": "egg:ts",
+	            "slot": "fft:ts",
+	            "order": 1
+	        },
+	        {
+	            "signal": "fft:fft-forward",
+	            "slot": "writer:fs-polar"
+	        },
+	        
+	        {
+	            "signal": "egg:egg-done",
+	            "slot": "profiler:stop"
+	        }
+        ],
+        
+        "comment": "which processor is in charge",
+        "run-queue":
+        [
+            "egg"
+        ]
+    },
+    
+    "comment": "configure each processor",
 
-As mentioned in the above example, some parameters can be specified multiple times; other cannot.  For example, the input filename for the egg processor should only be specified once.  If it is specified multiple times within a configuration file, there is no guarantee which value will be used.  On the other hand, you can specify multiple correlation pairs for the correlator to use.  The same name ("corr-pair") is used to specify each pair.
+    "egg":
+    {
+        "filename": "/path/to/file.egg",
+        "slice-size": 16384,
+        "number-of-slices": 1
+    },
+    
+    "fft":
+    {
+        "transform-flag": "ESTIMATE"
+    },
+    
+    "writer":
+    {
+        "output-file": "/path/to/file.root",
+        "file-flag": "recreate"
+    }
+}
+```
 
 ## Command-Line Options
 The built-in options are discussed above.  Those are available for any program using Katydid's application interface.
@@ -48,4 +97,4 @@ The built-in options are discussed above.  Those are available for any program u
 Other command-line options can be added by various parts of the code to provide short-cuts for setting certain parameters.  Generally there are also configuration-file options available that can set the same parameters; Command-line options always take precedence over settings from a configuration file.  The command-line options available for an application can be found using the -h (--help) command-line option.
 
 ### Modifying Configuration-File Parameters from the Command Line
-Even if an application or a class does not specify a command-line option for modifying a certain parameter, it is still possible to set that parameter from the command line.  When a configuration file is read, all of the parameters specified therein become available as configuration-file options.  The entire nested address of the parameter is used as the command-line-option name.  To see how this works, choose an application, and pass it a configuration file (using -c), and the --help-config.  The configuration file will be read in so that the available options are known, and then the help message will be printed, and the program will exit.
+Even if an application or a class does not specify a command-line option for modifying a certain parameter, it is still possible to set that parameter from the command line, or add parameters to the configuration.  The entire nested address of the parameter is used as the command-line-option name.  For example, to change the FFTW transform flag in the above configuration file, one would use `--fft.transform-flag="PATIENT"`.
