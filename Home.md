@@ -13,7 +13,7 @@
 * For Users
   * [[The Big Idea]]
   * [[User Interface]]
-  * [[Executables]]
+  * [[Executables]] (outdated)
   * [[Processors]]
   * [[Setting up a Config File]]
 * For Developers
