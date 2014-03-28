@@ -34,7 +34,7 @@
 ## Requirements
 * Tested on: Mac OS X and Linux
 * Compilers tested: gcc and LLVM
-* [CMake](http://www.cmake.org) 2.6 or higher
+* [CMake](http://www.cmake.org) 2.8 or higher
 * Monarch (included as a submodule of Katydid)
 * Protobuf
 * Boost -- headers, plus the following libraries: date_time, filesystem, program_options, system, thread
