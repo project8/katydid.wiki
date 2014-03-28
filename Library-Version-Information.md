@@ -6,16 +6,21 @@ Development and use of katydid happens on a variety of different systems. The li
 ### Known to Work
 * Linux (Gentoo) kernel 3.7.10 x86_64
 * Mac OSX 10.7.5 x86_64
+* Ubuntu 13.04
 
 ## Compilers
 ### Known to work
 * gcc: 4.6.3
 * clang: Apple 3.1 (based on LLVM 3.1svn)
 
+### Known to not work
+* gcc: 4.3.5
+
 ## Google Protocol Buffers (protobuf)
 ### Known to work
 * 2.4.0a
 * 2.4.1
+* 2.5.0
 
 ## boost
 ### Known to work
