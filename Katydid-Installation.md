@@ -39,4 +39,14 @@ The following two command will, respectively, compile and install Katydid:
 If everything compiles and installs correctly, Katydid is ready to use.  If there were problems with the installation process, please see the Installation Problems section below.
 
 ## Installation Problems
+
 * There's a bug in Boost that's a problem when compiling with LLVM (including using the default compiler in Mac OS X 10.7).  This was fixed in Boost 1.49.00.  If you don't have access to that version you can fix the problem by making the following change:  on line 565 of boost/signals2/detail/auto_buffer.hpp, change the word "size" to "size_arg" (not including the quotes).  Boost need not be recompiled.
+
+* Building Katydid with clang (e.g. Mac using Xcode and Boost installed via HomeBrew)
+    * Error message: " ./boost/atomic/detail/gcc-atomic.hpp:961:64: error: no matching constructor for initialization of 'storage_type' (aka 'boost::atomics::detail::storage128_type') "
+    * Problem observed on a Mac with Boost-1.55.0 installed via HomeBrew.  This problem has been patched for later versions of Boost, but not on the latest version available on HomeBrew.
+    * Fix: 
+        1. Update Boost.  If already using latest version, try the following.
+        1. Download gcc-atomic.hpp and cas128strong.hpp with fixes suggested from:
+            - https://github.com/boostorg/atomic/commit/e4bde20f2eec0a51be14533871d2123bd2ab9cf3
+            - https://github.com/boostorg/atomic/commit/6bb71fdd8f7cc346d90fb14beb38b7297fc1ffd9
