@@ -11,6 +11,7 @@
 ## Contents
 * [[Getting and Installing Katydid|Katydid Installation]]
 * For Users
+  * [[Proto-Quick-Start Guide]]
   * [[The Big Idea]]
   * [[User Interface]]
   * [[Executables]] (outdated)
