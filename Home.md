@@ -14,6 +14,8 @@
   * [[Proto-Quick-Start Guide]]
   * [[The Big Idea]]
   * [[User Interface]]
+    * [Configuration Files](https://github.com/project8/katydid/wiki/User-Interface#configuration-files)
+    * [Command-Line Options](https://github.com/project8/katydid/wiki/User-Interface#command-line-options)
   * [[Executables]] (outdated)
   * [[Processors]]
   * [[Setting up a Config File]]
