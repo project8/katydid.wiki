@@ -58,7 +58,7 @@ If everything compiles and installs correctly, Katydid is ready to use.  If ther
             - https://github.com/boostorg/atomic/commit/e4bde20f2eec0a51be14533871d2123bd2ab9cf3
             - https://github.com/boostorg/atomic/commit/6bb71fdd8f7cc346d90fb14beb38b7297fc1ffd9
 
-## Finding and linking to libraries and packages:
+### Finding and linking to libraries and packages:
 
 cmake looks for libraries using environment 
 variables defined in the FindPackage.cmake files.  
@@ -87,7 +87,7 @@ the cmake syntax for Katydid can work like this:
 -DPROTOBUF_PROTOC_LIBRARY=/path/to/include/lib/libprotoc.so 
 -DPROTOBUF_PROTOC_EXECUTABLE=/path/to/include/bin/protoc ~/katydid
 
-## Compilers:
+### Compilers:
 
 gcc 4.6 or newer is probably the best way to get started.  
 Also, the chosen version gcc should be also be used to build 
