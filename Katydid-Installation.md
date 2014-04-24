@@ -50,3 +50,40 @@ If everything compiles and installs correctly, Katydid is ready to use.  If ther
         1. Download gcc-atomic.hpp and cas128strong.hpp with fixes suggested from:
             - https://github.com/boostorg/atomic/commit/e4bde20f2eec0a51be14533871d2123bd2ab9cf3
             - https://github.com/boostorg/atomic/commit/6bb71fdd8f7cc346d90fb14beb38b7297fc1ffd9
+
+## Finding and linking to libraries and packages:
+
+cmake looks for libraries using environment 
+variables defined in the FindPackage.cmake files.  
+Some of these FindPackage.cmake files are distributed with
+Katydid.  Other FindPackage.cmake files may already reside
+in group directories on the local Linux machine.
+The ~/katydid/cmake/*.cmake files should override
+the local *.cmake files but this needs to be 
+confirmed.
+
+The required environment variables should be 
+defined, for example, in the .bashrc file as
+
+export BOOST_ROOT=/path/to/boost_1_55_0 <br>
+echo $BOOST_ROOT
+
+If there is no *.cmake file immediately available 
+for a particular library/package, then the environment 
+variables can be defined on the cmake command line
+one at a time.  For example, for a locally-installed
+version of Protobuf without a FindProtobuf.cmake file,
+the cmake syntax for Katydid can work like this:
+
+> cmake -DPROTOBUF_INCLUDE_DIR=/path/to/include 
+-DPROTOBUF_LIBRARY=/path/to/include/lib/libprotobuf.so 
+-DPROTOBUF_PROTOC_LIBRARY=/path/to/include/lib/libprotoc.so 
+-DPROTOBUF_PROTOC_EXECUTABLE=/path/to/include/bin/protoc ~/katydid
+
+## Compilers:
+
+gcc 4.6 or newer is probably the best way to get started.  
+Also, the chosen version gcc should be also be used to build 
+the Boost libraries.  CERN/Root does not appear to be as 
+sensitive to the compiler version and can be compiled with
+gcc 4.3, for example.
