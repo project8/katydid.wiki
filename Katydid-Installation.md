@@ -12,6 +12,13 @@ The master branch of the source code can be cloned from the Github repository in
 
     > git clone https://github.com/project8/katydid.git
 
+In case of this error:  
+>fatal: Unable to find remote helper for 'https' 
+
+Git can be configured locally to connect using ssh instead of https, 
+as suggested [here](https://github.com/project8/katydid/pull/17#issuecomment-40320378).
+
+
 ## Installing Katydid
 CMake allows you to create a variety of different build systems.  The only option supported here is for Unix Makefiles.
 
