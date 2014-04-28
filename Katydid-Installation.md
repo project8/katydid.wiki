@@ -12,11 +12,18 @@ The master branch of the source code can be cloned from the Github repository in
 
     > git clone https://github.com/project8/katydid.git
 
-In case of this error:  
->fatal: Unable to find remote helper for 'https' 
+You will also need to clone the Monarch and libthorax submodules:
 
-Git can be configured locally to connect using ssh instead of https, 
-as suggested [here](https://github.com/project8/katydid/pull/17#issuecomment-40320378).
+    > cd katydid
+    > git submodule update --init --recursive
+
+On some systems the default submodule cloning method (via the ```https``` protocol) won't work, and will give you an error that looks something like this: 
+ 
+    fatal: Unable to find remote helper for 'https' 
+
+To fix this problem, git can be configured locally to connect using `ssh` instead of `https`.  The following command will update your global git config:
+
+    > git config --global url.git@github.com:.insteadOf https://github.com/
 
 
 ## Installing Katydid
