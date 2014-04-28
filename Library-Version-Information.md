@@ -26,6 +26,7 @@ Development and use of katydid happens on a variety of different systems. The li
 ### Known to work
 * 1.49.0
 * 1.52.0
+* 1.55.0 [patched](Katydid-Installation#installation-problems)
 
 ## fftw
 ### Known to Work
