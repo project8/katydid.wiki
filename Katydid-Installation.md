@@ -94,10 +94,10 @@ the cmake syntax for Katydid can work like this:
 -DPROTOBUF_PROTOC_LIBRARY=/path/to/include/lib/libprotoc.so 
 -DPROTOBUF_PROTOC_EXECUTABLE=/path/to/include/bin/protoc ~/katydid
 
-### Compilers:
+### Compilers
 
-gcc 4.6 or newer is probably the best way to get started.  
-Also, the chosen version gcc should be also be used to build 
-the Boost libraries.  CERN/Root does not appear to be as 
-sensitive to the compiler version and can be compiled with
-gcc 4.3, for example.
+The basic requirements are either gcc 4.6 or higher, or Clang 3.1 or higher.
+
+More detailed information can be found on the [[Library-Version-Information]] page.
+
+The chosen compiler should also be used to build the Boost libraries.
