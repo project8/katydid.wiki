@@ -36,7 +36,7 @@
 
 ## Requirements
 * Tested on: Mac OS X and Linux
-* Compilers tested: gcc and LLVM
+* Compilers tested: gcc (4.6 or higher) and LLVM (3.1 or higher)
 * [CMake](http://www.cmake.org) 2.8 or higher
 * Monarch (included as a submodule of Katydid)
 * Protobuf
