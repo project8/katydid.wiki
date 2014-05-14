@@ -17,7 +17,7 @@ You will also need to clone the Monarch and libthorax submodules:
     > cd katydid
     > git submodule update --init --recursive
 
-On some systems the default submodule cloning method (via the ```https``` protocol) won't work, and will give you an error that looks something like this: 
+On some systems the default submodule cloning method (via the `https` protocol) won't work, and will give you an error that looks something like this: 
  
     fatal: Unable to find remote helper for 'https' 
 
@@ -25,6 +25,14 @@ To fix this problem, git can be configured locally to connect using `ssh` instea
 
     > git config --global url.git@github.com:.insteadOf https://github.com/
 
+On other systems, you may not be able to use the `ssh` protocol, and you might get an error that looks something like this:
+
+    fatal: unable to connect to github.com:
+    github.com[0: 192.30.252.128]: errno=Connection refused
+
+To fix this problem, git can be configured locally to connect using `https` instead of `ssh`.  The following command will update your global git config:
+
+    > git config --global url.https://github.com.insteadOf git@github.com
 
 ## Installing Katydid
 CMake allows you to create a variety of different build systems.  The only option supported here is for Unix Makefiles.
