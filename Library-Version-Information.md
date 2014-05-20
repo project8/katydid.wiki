@@ -1,3 +1,8 @@
+[[_TOC_]]
+
+* auto-gen TOC:
+{:toc}
+
 Development and use of katydid happens on a variety of different systems. The list of versions known to work or not work will be kept here along with other potentially useful information.
 
 
