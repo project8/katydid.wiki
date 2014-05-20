@@ -49,14 +49,20 @@ Development and use of katydid happens on a variety of different systems. The li
 * 3.0.6 (warns that sparse module API is not stable and katydid does not build, have not tested further)
 
 
+## Matlab
+### Known to work
+
+### Known to have issues
+* R2014 - Requires C++11 (tested on a Mac)
+
 ## Matlab Compiler Runtime (MCR)
 ### Known to Work
 * R2014a - works on both Linux and Mac systems
+* R2012b - works on Mac systems
 
 ### Known to have issues
-* R2013a - Has conflicts with Boost on Mac system
-* R2012b - Has conflicts with Boost on Linux system
-
+* R2013a - Requires C++11 (tested on a Mac)
+* R2012b - Tested on a Linux system with a different boost version; segfaulted
 
 
 # System Lists
