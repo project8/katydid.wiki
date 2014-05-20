@@ -48,6 +48,15 @@ Development and use of katydid happens on a variety of different systems. The li
 ### Known to have issues
 * 3.0.6 (warns that sparse module API is not stable and katydid does not build, have not tested further)
 
+## Matlab Compiler Runtime (MCR)
+### Known to Work
+* R2014a - works on both Linux and Mac systems
+### Known to have issues
+* R2013a - Has conflicts with Boost on Mac system
+* R2012b - Has conflicts with Boost on Linux system
+
+
+
 # System Lists
 ## myrna
 the following are installed from portage
