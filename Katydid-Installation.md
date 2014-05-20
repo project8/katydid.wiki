@@ -87,7 +87,7 @@ To enable Matlab in Katydid, before you compile it with make, run ccmake and set
 * /Applications/MATLAB/MATLAB_Compiler_Runtime/v83/extern/include
 * /Applications/MATLAB/MATLAB_Compiler_Runtime/v83/bin/maci64
 
-Finally, when configuring the egg-processor with a JSON file, use "egg-reader": "rsamat".
+Finally, when configuring the egg-processor with a JSON file, use `"egg-reader": "rsamat"`.
 
 
 ## Finding and linking to libraries and packages:
