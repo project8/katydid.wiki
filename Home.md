@@ -44,7 +44,7 @@
 * FFTW3 -- version 3.3 or newer
 * Eigen -- optional, though some functionality will not be available without it
 * ROOT -- optional, though some functionality will not be available without it
-* Matlab or Matlab Compiler Runtime (MCR) -- optional, though some functionality will not be available without it.  Please see [[Library-Version-Information]] for version compatibility.
+* Matlab or Matlab Compiler Runtime (MCR) -- optional, though some functionality will not be available without it.  Please see [[Library-Version-Information|https://github.com/project8/katydid/wiki/Library-Version-Information#matlab]] for version compatibility.
 * log4cxx -- optional
 
 More detailed information can be found on the [[Library-Version-Information]] page.
