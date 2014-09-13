@@ -19,6 +19,7 @@
   * [[Executables]] (outdated)
   * [[Processors]]
   * [[Setting up a Config File]]
+  * [[Output Formats]]
 * For Developers
   * [[Contributing to Katydid]]
   * [[Modules]]
