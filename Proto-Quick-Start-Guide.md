@@ -15,5 +15,8 @@ These instructions assume that you've compiled and installed Katydid. The instal
 ### Notes about getting started with Katydid
 **How did it go for you? Suggestions? Problems? Additions?**
 
-- The Default KatydidPSConfig.json file will need .egg files to generate the output .root file. However Katydid is capable of reading RSA .mat files right now. In order to do that you need to update KatydidPSConfig.json . First of all go to line 43 and change "egg3" to "rsamat". But things are never that simple. The time series that come out of regular digitizer egg files, and the time series that come out of .mat files are different. In the latter case, each sample is a complex number, while in the former case, each sample is a real number. To account for this change you need to go to line 21 and replace "fft:ts-real" by "fft:ts-fftw" and also change "to-ps:fs-polar-to-psd" to "to-ps:fs-fftw-to-psd" in line 25. 
+- The out-of-the-box KatydidPSConfig.json file will read an egg3 file.  If you want to read an RSA mat file, do the following:
+  - At line 43 change ``"egg3"`` to ``"rsamat"`` to tell the egg processor to use the proper file reader.
+  - Since RSA files contain complex time-domain data, you'll need to change the slot used in the FFT processor from ``"fft:ts-real"`` to ``"fft:ts-fftw"`` at line 21.
+  - For the same reason, you'll need to change the slot used in the to-power processor from ``"to-ps:fs-polar-to-psd"`` to ``"to-ps:fs-fftw-to-psd"`` at line 25.
 * . . .
