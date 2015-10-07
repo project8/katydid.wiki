@@ -6,75 +6,56 @@ Before getting to the configuration files or command-line options, there are thr
 * **-c [--config] /path/to/config/file.json** -- Specifies the path to the configuration file that should be used.
 
 ## Configuration Files
-* **Note**: In January 2014 some changes were made to the format of configuration files due to the introduction of new configuration-parameter storage classes. Please see [this page](https://github.com/project8/katydid/wiki/Configuration-File-Format-Changes,-January-2014) for details on what changed, and instructions on how to update your configuration files.
-Configuration files in Katydid are formatted using JSON.  All standard JSON notation is supported.  The parameters in a configuration file are organized into blocks with curly brackets.  Parameters appear as comma-separated name-value pairs, where the name is a string in quotes, and the value can be a quoted string, an integer or floating-point number (floating-point numbers should NOT end in a decimal), a boolean ("true" or "false" without quotes), an array of parameters, or a nested block of parameters.
-
 Configuration files are broken up into two main sections:
 * Configuring the processor toolbox, including defining which processors will be used, how they are connected, and which processor(s) is in charge of the run,
 * Configuring each individual processor.
 
 Here is an example of an annotated JSON-formatted configuration file:
 
-```
+```json
 {
     "processor-toolbox":
     {
-        "comment": "declare which processors will be used, and how they will be referenced in this file",
         "processors":
         [
-	        { "type": "egg-processor",       "name": "egg" },
-	        { "type": "simple-fft",          "name": "fft" },
-	        { "type": "basic-root-writer",   "name": "writer" },
-	        { "type": "throughput-profiler", "name": "profiler" }
+            { "type": "egg-processor",       "name": "egg" },
+            { "type": "forward-fftw",        "name": "fft" },
+            { "type": "convert-to-power",    "name": "to-ps" },
+            { "type": "basic-root-writer",   "name": "writer" }
         ],
         
-        "comment": "set the connections between the processors",
         "connections":
         [
-	        {
-	            "signal": "egg:header",
-	            "slot": "fft:header",
-	            "order": 0
-	        },
-	        {
-	            "signal": "egg:header",
-	            "slot": "profiler:start",
-	            "order": 1
-	        },
+	    {
+	        "signal": "egg:header",
+	        "slot": "fft:header"
+	    },
 	        
-	        {
-	            "signal": "egg:ts",
-	            "slot": "profiler:data",
-	            "order": 0
-	        },
-	        {
-	            "signal": "egg:ts",
-	            "slot": "fft:ts",
-	            "order": 1
-	        },
-	        {
-	            "signal": "fft:fft-forward",
-	            "slot": "writer:fs-polar"
-	        },
-	        
-	        {
-	            "signal": "egg:egg-done",
-	            "slot": "profiler:stop"
-	        }
+	    {
+	        "signal": "egg:ts",
+	        "slot": "fft:ts-fftw"
+	    },
+	    {
+	        "signal": "fft:fft",
+                "slot": "to-ps:fs-fftw-to-psd"
+            },
+            {
+                "signal": "to-ps:psd",
+	        "slot": "writer:ps"
+	    }
         ],
         
-        "comment": "which processor is in charge",
         "run-queue":
         [
             "egg"
         ]
     },
     
-    "comment": "configure each processor",
 
     "egg":
     {
         "filename": "/path/to/file.egg",
+        "egg-reader": "egg3",
         "slice-size": 16384,
         "number-of-slices": 1
     },
@@ -90,6 +71,7 @@ Here is an example of an annotated JSON-formatted configuration file:
         "file-flag": "recreate"
     }
 }
+
 ```
 
 ## Command-Line Options
