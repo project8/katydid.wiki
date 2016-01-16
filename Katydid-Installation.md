@@ -35,28 +35,36 @@ To fix this problem, git can be configured locally to connect using `https` inst
     > git config --global url.https://github.com.insteadOf git@github.com
 
 # Installing Katydid
-CMake allows you to create a variety of different build systems.  The only option supported here is for Unix Makefiles.
+CMake allows you to create a variety of different build systems.  The repository includes a hierarchy of CMakeLists.txt files that tell CMake how the project should be built.  The only option supported here is for Unix Makefiles.
 
-All commands to build Katydid are run from the top-level directory of the source tree.
+These instructions assume that you start from the top-level directory of your repository.
+
+## Build directory
+
+The best practice for building Katydid (or any package, for that matter) is to keep your build files separate from your source tree.  This is done easily with CMake by creating a build directory.  Typically this can be a directory within your source tree.
+
+    > mkdir build
+    > cd build
 
 ## Configuring the Installation
-The simplest way to configure Katydid is to use the `cmake` command:
+The simplest way to configure Katydid is to use the `cmake` command.  The `..` argument tells CMake to look one directory up for the main CMakeLists.txt file:
 
-    > cmake .
+    > cmake ..
 
 Alternatively you can use `ccmake` or `cmake-gui` to interactively select your configuration:
 
-    > ccmake .
+    > ccmake ..
 
 or
 
-    > cmake-gui .
+    > cmake-gui .. &
 
 ## Compiling and Installing
-The following two command will, respectively, compile and install Katydid:
+The following two command will compile and install Katydid:
 
-    > make
     > make install
+
+The default install directory (or "prefix") is within your build directory.
 
 If everything compiles and installs correctly, Katydid is ready to use.  If there were problems with the installation process, please see the Installation Problems section below.
 
