@@ -1,3 +1,6 @@
+Jan 2018: this page is deprecated in favor of the online documentation built through the code. It's hosted at: http://katydid.readthedocs.io. Additionally, issues should be reported through the issue tracker not a wiki page. <snark>
+
+
 Known bugs/features/things-to-watch-out-for should be listed here. Please try to keep the list up-to-date as new things are found and existing problems are solved.
 
 # Things to watch out for
