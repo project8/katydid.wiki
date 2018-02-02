@@ -1,3 +1,6 @@
+Jan 2018: this page is deprecated in favor of the online documentation built through the code. It's hosted at: http://katydid.readthedocs.io
+
+
 ### Very Basic Getting-Started Notes
 
 These instructions assume that you've compiled and installed Katydid. The installation prefix will be referred to as ${PREFIX}.
