@@ -1,3 +1,5 @@
+Jan 2018: this page is deprecated in favor of the online documentation built through the code. It's hosted at: http://katydid.readthedocs.io
+
 ## Git
 Katydid uses the Git version control system.  There are many resources available on the Web if you're new to Git or just need to brush up on the commands:
 
