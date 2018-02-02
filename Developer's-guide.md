@@ -1,3 +1,5 @@
+Jan 2018: this page is deprecated in favor of the online documentation built through the code. It's hosted at: http://katydid.readthedocs.io
+
 # Concepts
 
 ## Processors and Data
