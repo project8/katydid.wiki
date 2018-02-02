@@ -1,3 +1,5 @@
+Jan 2018: this page is deprecated in favor of the online documentation built through the code. It's hosted at: http://katydid.readthedocs.io
+
 Three sets of executables are built: "Main," "Profiling," and "Validation."  The former includes the programs used for performing actual analyses.  The latter contains small applications used to verify particular parts of Katydid.
 
 ## Main Applications
