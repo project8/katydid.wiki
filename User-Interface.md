@@ -1,3 +1,6 @@
+Jan 2018: this page is deprecated in favor of the online documentation built through the code. It's hosted at: http://katydid.readthedocs.io
+
+
 For programs that use the "official" application interface (e.g. via the Katydid application) a user sets options in a program using either a configuration file, or command-line options.  Both of these mechanisms allow the user to change the parameters of a program without recompiling any code.
 
 Before getting to the configuration files or command-line options, there are three important built-in command line options that all users should be aware of:
