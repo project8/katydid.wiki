@@ -1,5 +1,7 @@
 # Katydid
 
+Jan 2018: This is page is deprecated in favor of the in-code documentation. See Doxygen, READMEs, and tutorials. 
+
 ## [[katydid_logo_small.png|alt=Katydid logo|width=100px|align=middle]] v1.6.0
 
 ### Katydid is a C++-based analysis toolkit for the Project 8 experiment.
